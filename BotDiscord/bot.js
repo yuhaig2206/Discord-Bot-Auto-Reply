@@ -273,5 +273,5 @@ client.on('messageCreate', async (message) => {
 });
 
 // ⚠️ KHÔNG ĐỂ TOKEN Ở ĐÂY NẾU BẠN UP LÊN PUBLIC
-client.login('MTM5NjY1ODc4MjI0MjczODIyNw.G6eak2.SWFDUdCyGmEssIeGurzAlzmceTW3f2HzsnQKRI');
+client.login('yourtokenhere');
 
