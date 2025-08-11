@@ -1,0 +1,71 @@
+{
+  "trigger": "key",
+  "chude": "LINK GET KEY FREE TẠI ĐÂY!!",
+  "ghichu": "Vượt link là sẽ có key chơi được 24h kể từ khi get key. Có gì thắc mắc vui lòng ib admin hoặc nhắn vào các kênh chat <#1376425633684389928> hoặc <#1379428129277218928> để được hỗ trợ nhé!",
+  "buttons": [
+    {
+      "ten": "WEBSITE BÁN KEY",
+      "style": "Link",
+      "link": "https://hnmod.top/",
+      "group": "2"
+    },
+    {
+      "ten": "📌 ZALO ADMIN",
+      "style": "Link",
+      "link": "http://zalo.me/0983117855",
+      "group": "3"
+    },
+    {
+      "ten": "GET KEY FREE",
+      "style": "Link",
+      "link": "https://snote.vip/notes/edit/YO64XX",
+      "group": "1"
+    },
+    {
+      "ten": "TẢI MAP",
+      "style": "Link",
+      "link": "https://bio.hnmod.top/",
+      "group": "4"
+    }
+  ],
+  "allowedChannels": [
+    "1396518663032410234",
+    "1379428129277218928"
+  ],
+  "triggers": {
+    "skin ảo": {
+      "chude": "Danh sách các skin có thể gặp trận ảo:",
+      "ghichu": "* **Nakroth:** Siêu Việt, Quỷ Thương Liệp Đế, Bạch Diện Chiến Thương\n* **Airi:** Bích Hải\n* **Lau:** Thứ Nguyên Vệ Thần\n* **Violet:** Vọng Nguyệt Long Cơ, Nobara Kugisaki\n* **Ngộ Không:** Nhóc Tỳ Bá Đạo, Tân Niên Võ Thần\n* **Lumia:** Mẹ Thiên Hạ\n* **Hayate:** Tu Di Thánh Đế\n* **Krixi:** Phù Thuỷ Thời Không, Tatsumaki Lốc Xoáy Kinh Hoàng\n* **Capheny:** Càn Nguyên Điện Chủ\n* **Billow:** Thiên Tướng - Độ Ách\n* **Baron:** Thiên Phủ - Tư Mệnh\n* **Tel'Annas:** Quang Thánh Điệu\n* **Paine:** Megumi\n* **Các Skin Evo**"
+    },
+    "dslenh": {
+      "chude": "📌 DANH SÁCH CÁC LỆNH BOT TRẢ LỜI TỰ ĐỘNG",
+      "ghichu": "🔑 `key` — Hiển thị các thông tin liên quan để get key.\n\n🎭 `skin ảo` — Hiển thị danh sách các skin có thể gặp trong trận ảo.\n\n🚫 `ban` — Hiển thị các cách fix ban hoặc hướng dẫn khắc phục."
+    },
+    "ban": {
+      "chude": "📌: Nếu bị ban mà không bị tố thì hãy reset dòng 1.",
+      "ghichu": "✅: Bước 1: Xoá game hack.\n✅: Bước 2: reset dòng 1: Cài đặt - Cài đặt chung - Chuyển hoặc đặt lại iPhone - Đặt lại - đặt lại tất cả - ok.\n✅: Bước 3: Tải game gốc chơi 2-5 game để rửa nick(chơi xog đăng xuất acc game gốc) rồi tải game hack chơi tiếp.\n⚠️: Không Mất Dữ Liệu."
+    },
+    "key": {
+      "chude": "LINK GET KEY FREE TẠI ĐÂY!!",
+      "ghichu": "Vượt link là sẽ có key chơi được 24h kể từ khi get key. Có gì thắc mắc vui lòng ib admin hoặc nhắn vào các kênh chat <#1376425633684389928>  hoặc <#1379428129277218928> để được hỗ trợ nhé!"
+    },
+    "Key": {
+      "chude": "LINK GET KEY FREE TẠI ĐÂY!!",
+      "ghichu": "Vượt link là sẽ có key chơi được 24h kể từ khi get key. Có gì thắc mắc vui lòng ib admin hoặc nhắn vào các kênh chat <#1376425633684389928>  hoặc <#1379428129277218928> để được hỗ trợ nhé!"
+    }
+  },
+  "stickMessages": {
+    "1397202775204565055": {
+      "messageId": "1402512761371623557",
+      "content": "TÌM NGƯỜI LEO RANK TẠI ĐÂY!"
+    },
+    "1396518663032410234": {
+      "messageId": "1397400015529443439",
+      "content": "CHỈ ADMIN MỚI CHAT ĐƯỢC"
+    },
+    "1379428129277218928": {
+      "messageId": "1402517867425038346",
+      "content": "CÁC LỆNH ĐỂ XEM BOT TẠI ĐÂY NHƯ SAU: `KEY`, `BAN`, `SKIN ẢO`(BOT SẼ AUTO XOÁ CHAT SAU 30S!)"
+    }
+  }
+}
